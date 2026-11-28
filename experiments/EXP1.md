@@ -21,4 +21,4 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 ![](/script/Lab1_code1.png)
 ![](/script/Lab1_code2.png)
 
-Link to Lab file [Lab1 script:]([LAB-1.ipynb](https://github.com/sijuswamyresearch/Mathematics-DigiLab/blob/main/Lab_1.ipynb))
+Link to Lab file [Lab1 script:](https://github.com/sijuswamyresearch/Mathematics-DigiLab/blob/main/Lab_1.ipynb)
